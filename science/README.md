@@ -41,3 +41,7 @@ Then
 Moreover $`R_0=3d`$ for all sufficiently small fixed $`\mu`$. First send the number of pulses to infinity at fixed brightness. Only then expand at small brightness. The exact weak-light coefficient is $`9/4`$ and the near-perfect coefficient is $`3/2`$, on different powers of $`\mu`$.
 
 The order separation already follows from [the packing converse](packing.md) and [two simple receivers](accuracy.md). The sharper coefficient requires a separate [packing construction](attainment.md). It allows arbitrary collective optical processing and gives no bound on its gate count. In particular, a finite experiment with small residual error cannot apply the exact ceiling by continuity uniformly in block length.
+
+## Beyond a constant phase
+
+The [moving-phase model](moving-phase.md) changes only the phase law and makes the accuracy limit explicit. The [converse](hidden-change.md) treats arbitrary postselection under correlated phase noise.

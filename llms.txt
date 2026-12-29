@@ -12,3 +12,7 @@ Which polarization qubits can be returned after storing only classical informati
 - verification/README.md explains python3 verification/check.py and small-sector controls.
 
 Do not equate mean fidelity approaching one with a guarantee of no errors in any accepted batch.
+
+- science/moving-phase.md treats Wiener and Poisson phase noise with hidden trine labels, charged interference pilots and rare block selection.
+- science/hidden-change.md proves the uniform converse for collective returns. At fixed positive κ/μ² every o(μ) yield is attainable as μ tends to zero with vanishing accepted error. Taking the error limit first at each brightness gives leading yield 3μ²/8.
+- verification/check_moving_phase.py tests the pilot, data effects, loss and phase compensation.

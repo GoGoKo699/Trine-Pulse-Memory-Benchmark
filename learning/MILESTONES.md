@@ -1,6 +1,6 @@
 # When can a classical memory return a pulse?
 
-The first twelve questions connect a polarization test to a measurement on a train of pulses. The next eighteen explain how exact decisions spend photon number, why the bound is attainable in weak light and what changes when small errors are allowed. Section numbers refer to John Watrous, [*The Theory of Quantum Information* (2018)](https://cs.uwaterloo.ca/~watrous/TQI/TQI.pdf), the [educational anchor](README.md#one-educational-anchor). The optical and asymptotic arguments are in the linked proofs.
+The first twelve questions connect a polarization test to a measurement on a train of pulses. The next eighteen explain how exact decisions spend photon number, why the bound is attainable in weak light and what changes when small errors are allowed. Section numbers refer to John Watrous, [*The Theory of Quantum Information* (2018)](https://cs.uwaterloo.ca/~watrous/TQI/TQI.pdf), the [measurement background](README.md#measurement-background). For moving phases also use the [coherent-state expansion](README.md#interference-across-photon-numbers). The optical and asymptotic arguments are in the linked proofs.
 
 ## Background and preliminaries
 
@@ -118,6 +118,8 @@ Combine M03–M05 and M26 with Sections 2.2.2 and 6.1.1. Explain why the [separa
 
 Use M02 and M26–M27 to relate the second and third [pilot moments](../science/accuracy.md#recovering-the-phase-without-knowing-pilot-labels) to a consistent phase estimate. Apply Section 3.2 to explain why sacrificing a vanishing fraction of pulses achieves the near-perfect bound while leaving a risk of wrong decisions.
 
+Use the optical expansion to predict the sign of the [one–two photon score](../science/moving-phase.md#how-to-spend-a-pilot) at phase zero and after a half turn. Count the pilots in both the averaging and rare-block receivers.
+
 ### M29 · What is lost when each phase is independent?
 
 Apply M06 and M10 to a [fixed photon count per pulse](../science/accuracy.md#independently-randomized-pulses). Average the even and odd contributions separately. Reconcile the two-slot value of $`3/16`$ with M15 and the [finite checks](../verification/README.md).
@@ -125,3 +127,5 @@ Apply M06 and M10 to a [fixed photon count per pulse](../science/accuracy.md#ind
 ### M30 · Which benchmark applies to a memory experiment?
 
 Integrate M12, M25 and M27–M29. Explain both the sixfold change in the exact quadratic coefficient and the linear rate allowed by vanishing accepted error. State the [order of limits](../science/README.md#the-rates) and why the [three benchmarks](../README.md) depend on the stated alphabet, phase law and score.
+
+Now compare the [two error limits](../science/moving-phase.md#the-two-limits) at positive noise. Trace the cost of a hidden sign change through [simultaneous returns](../science/hidden-change.md#charge-simultaneous-returns). Why must the nonzero charge and the tested label belong to different slots?
