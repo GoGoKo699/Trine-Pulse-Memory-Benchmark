@@ -6,7 +6,7 @@ We prove that $`3d`$ is attainable in the block limit at every sufficiently smal
 
 ## Two distributions for unused photons
 
-For one site write $`Q=A+B`$ and $`D=Q-\mathbf1_{\{A-B\not\equiv0\pmod3\}}`$. Denote the sums by $`N,H`$, so $`H=N-M`$. Put $`p=\Pr(D\gt0)`$, $`c=\operatorname{Cov}(Q,D)/\mu`$ and $`v=\operatorname{Var}(D)-\mu c^2`$. At two photons the two signs agree with probability one half, giving $`D=1`$, and disagree otherwise, giving $`D=2`$. Higher counts contribute $`O(\mu^3)`$ even to the second moments. Hence
+For one site write $`Q=A+B`$ and $`D=Q-\mathbf1_{\{A-B\not\equiv0\pmod3\}}`$. Denote the sums by $`N,H`$, so $`H=N-M`$. Put $`p=\Pr(D\gt0)`$, $`c=\mathrm{Cov}(Q,D)/\mu`$ and $`v=\mathrm{Var}(D)-\mu c^2`$. At two photons the two signs agree with probability one half, giving $`D=1`$, and disagree otherwise, giving $`D=2`$. Higher counts contribute $`O(\mu^3)`$ even to the second moments. Hence
 
 ```math
  p=\mu^2/2+O(\mu^3),\quad d=\mathbb ED=3\mu^2/4+O(\mu^3),
@@ -16,7 +16,7 @@ For one site write $`Q=A+B`$ and $`D=Q-\mathbf1_{\{A-B\not\equiv0\pmod3\}}`$. De
 Choose small brightness with $`v\gt 2d/3`$ and $`4d\lt\mu\lt1`$, subject also to the strict cost gap below. Fix $`0\lt s\lt3d`$, $`k=\lfloor ns\rfloor`$. A cube returning $`k`$ labels consumes the following law of slack at fixed total $`N`$,
 
 ```math
- H=J+\operatorname{Bin}(k,1/3),\qquad J=N-m-k,
+ H=J+\mathrm{Bin}(k,1/3),\qquad J=N-m-k,
 ```
 
 where $`m`$ counts nonzero spectator charges. Fix positive cutoffs $`A_0,B_0`$. Only use sectors $`|N-n\mu|\le A_0\sqrt n`$. Give each integer $`J`$ mass equal to the normal density of mean $`j_0=nd+c(N-n\mu)-k/3`$ and variance $`nv-2k/9`$ evaluated at $`J`$, for $`|J-j_0|\le B_0\sqrt n`$. Set other masses to zero without renormalizing. For large $`n`$ all these integers satisfy $`J\ge0`$ and $`0\le N-J-k\le n-k`$ since $`d-s/3\gt0`$ and $`d+2s/3\lt\mu`$. Call the proposed slack masses $`T_N(h)`$.
