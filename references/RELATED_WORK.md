@@ -11,3 +11,9 @@ The additional question is how many coordinates of a random word can be certifie
 [Ramsey pattern readout](https://github.com/GoGoKo699/Ramsey-Pattern-Readout/blob/fc22920c25ebf123879ab2f0eaf9d8462b250d26/science/collective.md) uses sectors for relative binary signs with whole-pattern scoring. [Streaming phase readout](https://github.com/GoGoKo699/Streaming-Phase-Reference-Readout/blob/05fe0f3d575d5a9a51d842563665354df019cd94/science/heralded-words.md) and [phase token return](https://github.com/GoGoKo699/Quantum-Heralded-Phase-Reference/blob/13c2b2ee2036b22b4b60c1f6b17378c95f306554/science/terminal-return.md) impose sequential decisions or a reference-return condition. The optical receiver here can wait for the complete train and consume it.
 
 [Structured bibliography](references.bib) · [Educational bridge](../learning/README.md)
+
+## Moving carriers
+
+The [laser comparison](https://github.com/GoGoKo699/Laser-von-Neumann-Entropy/blob/cdb7b5971290ad8192f5c8d962e1ece74fa89807/science/telegraph-phase.md) supplies the two phase laws, their first-order match and the distinction between field statistics and hidden trajectories. Here the phases drive discrete trine preparations. The entropy rate of the continuous field gives no bound on selective polarization returns.
+
+[Quasi-unambiguous discrimination with phase fluctuations](https://doi.org/10.1016/j.optcom.2013.04.067) examines the effect of an estimated carrier on discrimination. The benchmark here optimizes over all joint measurements and charges every pulse. The [pilot construction](../science/moving-phase.md) uses a Fock expansion from [Weedbrook et al., Sec. II.B](https://arxiv.org/pdf/1110.3234#page=7). The [hidden-change argument](../science/hidden-change.md) adds a constraint on arbitrary simultaneous returns that cannot be inferred from one estimator's variance.
