@@ -6,7 +6,7 @@ We prove that $`3d`$ is attainable in the block limit at every sufficiently smal
 
 ## Two distributions for unused photons
 
-For one site write $`Q=A+B`$ and $`D=Q-\mathbf1_{\{A-B\not\equiv0\pmod3\}}`$. Denote the sums by $`N,H`$, so $`H=N-M`$. Put $`p=\Pr(D\gt0)`$, $`c=\mathrm{Cov}(Q,D)/\mu`$ and $`v=\mathrm{Var}(D)-\mu c^2`$. At two photons the two signs agree with probability one half, giving $`D=1`$, and disagree otherwise, giving $`D=2`$. Higher counts contribute $`O(\mu^3)`$ even to the second moments. Hence
+For one site let the charge be $`Z=(A-B)\bmod 3`$ and write $`Q=A+B`$ and $`D=Q-\mathbf1_{\{Z\ne0\}}`$. Denote the sums by $`N,H`$, so $`H=N-M`$. Put $`p=\Pr(D\gt0)`$, $`c=\mathrm{Cov}(Q,D)/\mu`$ and $`v=\mathrm{Var}(D)-\mu c^2`$. At two photons the two signs agree with probability one half, giving $`D=1`$, and disagree otherwise, giving $`D=2`$. Higher counts contribute $`O(\mu^3)`$ even to the second moments. Hence
 
 ```math
  p=\mu^2/2+O(\mu^3),\quad d=\mathbb ED=3\mu^2/4+O(\mu^3),
