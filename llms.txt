@@ -1,0 +1,14 @@
+# Trine Pulse Memory Benchmark
+
+Which polarization qubits can be returned after storing only classical information?
+
+- README.md compares the three asymptotic benchmarks.
+- science/README.md freezes optical representatives, phase law, scoring and order of limits.
+- science/packing.md proves the exact sector optimization and photon bound.
+- science/attainment.md attains the bound only at sufficiently small fixed brightness.
+- science/accuracy.md treats the revealed phase, pilots, the compactness converse and independent phases.
+- learning/README.md and learning/MILESTONES.md connect measurement theory and a two-pulse example to the proofs.
+- references/RELATED_WORK.md and references/references.bib locate imported ingredients.
+- verification/README.md explains python3 verification/check.py and small-sector controls.
+
+Do not equate mean fidelity approaching one with a guarantee of no errors in any accepted batch.
